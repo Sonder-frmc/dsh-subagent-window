@@ -1,7 +1,7 @@
 {
   "name": "@local/subagent-window",
   "version": "1.0.0",
-  "private": true,
+  "private": false,
   "type": "module",
   "description": "Floats a DSH subagent's conversation in a draggable in-app window, so you can keep the main conversation visible while reading, messaging, confirming permissions or stopping that subagent.",
   "exports": {
@@ -38,9 +38,13 @@
     "floating-window"
   ],
   "license": "MIT",
+  "author": "Sonder-frmc",
   "homepage": "https://github.com/Sonder-frmc/dsh-subagent-window#readme",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Sonder-frmc/dsh-subagent-window.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Sonder-frmc/dsh-subagent-window/issues"
   }
 }
